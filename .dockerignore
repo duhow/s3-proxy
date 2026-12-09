@@ -1,9 +1,0 @@
-*
-!go.mod
-!go.sum
-!cmd/
-!pkg/
-!templates/
-**/*_test.go
-**/testdata/
-!.git
